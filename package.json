@@ -69,7 +69,7 @@
     "jest-fixed-jsdom": "^0.0.11",
     "postcss": "^8.5.34",
     "postcss-preset-env": "^11.6.3",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
     "tsx": "4.23.15",
